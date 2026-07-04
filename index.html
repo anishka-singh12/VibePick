@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VibePick | Mood Based Recommender</title>
+
+  <!-- CSS File Link -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <h2 class="logo">VibePick</h2>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#moods">Moods</a>
+      <a href="#result">Result</a>
+      <a href="#favorites">Favorites</a>
+       <button class="theme-toggle" id="theme-toggle">🌙</button>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p class="small-heading">Mood Based Lifestyle Recommender</p>
+
+      <h1>Find the perfect vibe for your mood.</h1>
+
+      <p class="hero-text">
+        Choose how you feel and get instant recommendations for movies, music,
+        outfits, food, activities and quotes that match your mood.
+      </p>
+
+      <a href="#moods" class="btn">Pick My Vibe</a>
+    </div>
+
+    <div class="hero-card">
+      <h3>Today’s Vibe</h3>
+      <p class="emoji">✨</p>
+      <p>Movies • Music • Outfits • Food • Quotes</p>
+    </div>
+  </section>
+
+  <!-- Mood Selection Section -->
+  <section class="mood-section" id="moods">
+    <h2>How are you feeling today?</h2>
+    <p class="section-text">Select a mood and let VibePick create your vibe pack.</p>
+
+    <div class="mood-container">
+
+      <div class="mood-card" data-mood="happy">
+        <span>😊</span>
+        <h3>Happy</h3>
+      </div>
+
+      <div class="mood-card" data-mood="sad">
+        <span>🥺</span>
+        <h3>Sad</h3>
+      </div>
+
+      <div class="mood-card" data-mood="chill">
+        <span>😌</span>
+        <h3>Chill</h3>
+      </div>
+
+      <div class="mood-card" data-mood="stressed">
+        <span>😵‍💫</span>
+        <h3>Stressed</h3>
+      </div>
+
+      <div class="mood-card" data-mood="productive">
+        <span>💻</span>
+        <h3>Productive</h3>
+      </div>
+
+      <div class="mood-card" data-mood="bored">
+        <span>😐</span>
+        <h3>Bored</h3>
+      </div>
+
+      <div class="mood-card" data-mood="romantic">
+        <span>🌷</span>
+        <h3>Romantic</h3>
+      </div>
+
+      <div class="mood-card" data-mood="party">
+        <span>🪩</span>
+        <h3>Party</h3>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- AI Mood Text Section -->
+  <section class="ai-section">
+    <h2>Not sure about your mood?</h2>
+    <p class="section-text">
+      Type how you feel and VibePick will try to detect your mood.
+    </p>
+
+    <div class="ai-box">
+      <input 
+        type="text" 
+        id="mood-input" 
+        placeholder="Example: I feel tired and stressed today..."
+      />
+
+      <button class="btn" id="detect-btn">Detect Mood</button>
+    </div>
+
+    <p id="detected-text"></p>
+  </section>
+
+  <!-- Result Section -->
+  <section class="result-section" id="result">
+    <h2 id="result-title">Your vibe will appear here</h2>
+
+    <div class="result-container" id="result-container">
+      <p class="empty-text">Pick a mood to see your recommendations.</p>
+    </div>
+    <div class="result-buttons">
+    <button class="btn shuffle-btn" id="shuffle-btn">Shuffle Vibe</button>
+    <button class="btn save-btn" id="save-btn">Save This Vibe</button>
+    </div>
+   
+  </section>
+
+  <!-- Favorites Section -->
+  <section class="favorites-section" id="favorites">
+    <h2>Saved Vibes</h2>
+    <p class="section-text">Your saved mood recommendations will appear here.</p>
+
+    <button class="btn clear-btn" id="clear-btn">Clear All Favorites</button>
+
+    <div class="favorites-container" id="favorites-container">
+      <p class="empty-text">No saved vibes yet.</p>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about-section">
+    <h2>About VibePick</h2>
+
+    <p>
+      VibePick is a mood-based lifestyle recommendation web app. It suggests
+      movies, music, outfits, activities, food and quotes according to the user’s
+      selected mood. This project uses HTML, CSS and JavaScript with DOM
+      manipulation, localStorage and dynamic UI updates.
+    </p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>Made with ✨ by Anishka</p>
+  </footer>
+  <div class="toast" id="toast">Vibe saved successfully ✨</div>
+
+  <!-- JavaScript File Link -->
+  <script src="script.js"></script>
+</body>
+</html>
